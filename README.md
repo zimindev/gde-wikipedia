@@ -5,6 +5,10 @@ You need two things: the free reader **Kiwix** and one big file with the article
 
 *Written December 2026, Kiwix 2.5.*
 
+![Offline Wikipedia in Kiwix: the Linux article in Ukrainian](images/kiwix-wikipedia.png)
+
+*Ukrainian Wikipedia in Kiwix on Arch Linux. Article: [Linux](https://uk.wikipedia.org/wiki/Linux), Wikipedia contributors, CC BY-SA 4.0.*
+
 **Jump to:** [Install Kiwix](#-step-1-install-kiwix) · [Choose a version](#-step-2-choose-a-version) ·
 [Download](#️-step-3-download) · [Open](#-step-4-open-it) · [Search](#-search) ·
 [Menu entry](#-add-wikipedia-to-the-applications-menu) · [Share on your network](#-read-it-from-a-phone-or-another-computer)
